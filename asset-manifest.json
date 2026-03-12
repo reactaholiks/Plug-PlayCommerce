@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Plug-PlayCommerce/static/css/main.c8f6d9ec.css",
+    "main.js": "/Plug-PlayCommerce/static/js/main.9cfe024f.js",
+    "static/js/453.26457a66.chunk.js": "/Plug-PlayCommerce/static/js/453.26457a66.chunk.js",
+    "index.html": "/Plug-PlayCommerce/index.html",
+    "main.c8f6d9ec.css.map": "/Plug-PlayCommerce/static/css/main.c8f6d9ec.css.map",
+    "main.9cfe024f.js.map": "/Plug-PlayCommerce/static/js/main.9cfe024f.js.map",
+    "453.26457a66.chunk.js.map": "/Plug-PlayCommerce/static/js/453.26457a66.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8f6d9ec.css",
+    "static/js/main.9cfe024f.js"
+  ]
+}
